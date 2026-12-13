@@ -1,3 +1,7 @@
+![Relay 1.0: your phone and PC, working as one](https://github.com/Amrit-droid-og/relay-releases/releases/download/v1.0.0/Relay-1.0-poster.png)
+
+[Watch the 25-second ad](https://github.com/Amrit-droid-og/relay-releases/releases/download/v1.0.0/Relay-1.0-ad.mp4)
+
 # Relay downloads
 
 Signed release binaries for Relay, a phone ↔ PC companion (Android + Linux + Windows). Get the newest files from **[Releases](../../releases/latest)**:
